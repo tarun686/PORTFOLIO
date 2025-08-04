@@ -1,0 +1,45 @@
+.project-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    
+  }
+.project-cards .card{
+    height: 380px;
+}
+.project-sec{
+    padding: 20px;
+
+}  
+.project-title
+{
+    margin-top: 40px;
+    color: aqua;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.card-img-top {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover; 
+  }
+  .name{
+    color: aqua;
+  }
+.card-text{
+    color: white;
+
+}
+a{
+
+    padding: 5px;
+    text-decoration: none;
+}
+a:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: transform 0.3s ease; 
+  }
+  
+  
