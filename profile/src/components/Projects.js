@@ -5,7 +5,8 @@ function Projects() {
     <div id="project" className="project-sec">
       <h1 className="project-title">Projects</h1>
       <div className="project-cards">
-        <a href="https://github.com/tarun686/CROWD-MONITORING-SYSTEM" target="_blank">
+        <a href="https://github.com/tarun686/CROWD-MONITORING-SYSTEM" target="_blank"
+rel="noopener noreferrer">
         <div className="card" style={{ width: "18rem" }}>
           <img className="card-img-top" src="/crowd.jpeg" alt="Crowd Project" />
           <div className="card-body">
@@ -16,7 +17,8 @@ function Projects() {
         </div>
         </a>
 
-            <a href="https://github.com/tarun686/REAL_TIME_COLOR_DETECTION" target="_blank">
+            <a href="https://github.com/tarun686/REAL_TIME_COLOR_DETECTION" target="_blank"
+rel="noopener noreferrer">
         <div className="card" style={{ width: "18rem" }}>
           <img className="card-img-top" src="/color1_1.jpg" alt="Color Tool" />
           <div className="card-body">
@@ -27,7 +29,8 @@ function Projects() {
         </div>
             </a>
 
-            <a href="https://tarun686.github.io/OS_VISUALISER/" target="_blank">
+            <a href="https://tarun686.github.io/OS_VISUALISER/" target="_blank"
+rel="noopener noreferrer">
         <div className="card" style={{ width: "18rem" }}>
           <img className="card-img-top" src="/os.png" alt="OS Visualizer" />
           <div className="card-body">
@@ -37,7 +40,8 @@ function Projects() {
           </div>
         </div>
         </a>
-        <a href="https://github.com/tarun686/big_integer" target="_blank">
+        <a href="https://github.com/tarun686/big_integer" target="_blank"
+rel="noopener noreferrer">
         <div className="card" style={{ width: "18rem" }}>
           <img className="card-img-top" src="/bigI.png" alt="Big Data" />
           <div className="card-body">

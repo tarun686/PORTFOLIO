@@ -62,7 +62,7 @@ function Hero() {
     }
   
     return () => clearTimeout(typingTimeout); // Clean up
-  }, [charIndex, wordIndex]);
+  }, [charIndex, wordIndex, words]);
   
 
   return (
@@ -76,13 +76,13 @@ function Hero() {
           -I'm a passionate <span id="me">{text}</span>
         </h3>
         <div id="social">
-          <a href="#" className="icon">
+          <a href="https://instagram.com/tarunn_.__" className="icon">
             <i className="fa fa-instagram"></i>
           </a>
           <a href="https://github.com/tarun686" className="icon">
             <i className="fa fa-github"></i>
           </a>
-          <a href="#" className="icon">
+          <a href="https://www.linkedin.com/in/tarun-chaturvedi-tc/" className="icon">
             <i className="fa fa-twitter"></i>
           </a>
           <a

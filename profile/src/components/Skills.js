@@ -6,7 +6,7 @@ function Skills() {
     { name: "C/C++", level: 80 },
     { name: "JavaScript", level: 75 },
     { name: "Python", level: 60 },
-    { name: "SQL", level: 55 },
+    { name: "SQL", level: 80 },
   ];
 
   const frameworkSkills = [
