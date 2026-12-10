@@ -1,0 +1,30 @@
+.edu_sec{
+    background-color: rgb(28, 28, 28) ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.section{
+    flex: 1 1;
+    padding: 20px;
+}
+.card{
+    background-color: rgb(42, 42, 42);
+    padding: 10px;
+    margin-bottom: 30px;
+}
+.title
+{
+    font-size: 38px;
+    color: aqua;
+    margin-bottom: 40px;
+}
+h3{
+    font-size: larger;
+}
+.date{
+    color: aqua;
+}
+.course{
+    color: white;
+}

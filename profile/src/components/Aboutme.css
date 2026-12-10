@@ -1,0 +1,41 @@
+.about-me {
+    background-color: rgb(28, 28, 28);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    padding: 40px 20px;
+    width: 100%;
+    height: px;
+    margin: 0 auto;
+  }
+  
+  .about-image {
+    flex: 1 1 250px;
+    text-align: center;
+  }
+  
+  #profile {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+  
+  .about-content {
+    flex: 2 1 500px;
+    color: white;
+  }
+  
+  .about-content h3 {
+    font-size: 28px;
+    color: aqua;
+    margin-bottom: 15px;
+  }
+  
+  .about-content p {
+    font-size: larger;
+    margin-bottom: 15px;
+    line-height: 1.6;
+  }
+  
