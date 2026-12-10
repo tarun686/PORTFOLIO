@@ -1,0 +1,95 @@
+* {
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background-color: black;
+  margin: 10px;
+  padding: 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.nav {
+  background-color: black;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+#nav_link {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+#nav_link a {
+  margin: 5px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+#nav_link a:hover {
+  color: aqua;
+}
+
+h3 {
+  color: rgb(255, 255, 255);
+}
+
+h1 {
+  font-size: clamp(24px, 6vw, 60px);
+  color: white;
+}
+
+.contain {
+  background-color: black;
+  padding: 10px;
+  border: solid 2px black;
+  height: 90vh;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  max-width: auto;
+}
+
+.icon {
+  margin: 10px;
+  color: aqua;
+  font-size: 30px;
+}
+
+.span-col {
+  color: aqua;
+}
+
+#me {
+  color: aqua;
+  display: inline-block;
+  min-width: 10ch; 
+}
+@media screen and (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #nav_link {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 10px;
+    gap: 12px;
+  }
+
+  #nav_link a {
+    margin: 5px 10px;
+    font-size: 14px;
+  }
+}

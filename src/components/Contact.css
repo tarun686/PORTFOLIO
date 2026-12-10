@@ -1,0 +1,41 @@
+.contact-form {
+    background-color: #111;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  h2{
+    text-align: center;
+    color:aqua ;  
+}
+  .contact-form label {
+    color: white;
+    font-weight: bold;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border: none;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+
+  }    
+.contact-form button {
+    background-color: rgb(130, 128, 128);
+    color: black;
+    border: 2px solid;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    transform: scale(1.05);
+    border-color: rgb(112, 195, 195);
+  }
+  
