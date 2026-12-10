@@ -6,7 +6,7 @@ import Education from "./components/Education";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-
+const words = ["Learner.", "Programmer.", "Developer.", "Engineer."];
 function App() {
   return (
     <div>
@@ -40,7 +40,7 @@ function Navbar() {
 }
 
 function Hero() {
-  const words = ["Learner.", "Programmer.", "Developer.", "Engineer."];
+ 
   const [text, setText] = useState("");
   const [wordIndex, setWordIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);
