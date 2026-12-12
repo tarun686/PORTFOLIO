@@ -51,6 +51,17 @@ rel="noopener noreferrer">
           </div>
         </div>
         </a>
+        <a href="https://github.com/tarun686/RIDEMATE" target="_blank"
+rel="noopener noreferrer">
+        <div className="card" style={{ width: "18rem" }}>
+          <img className="card-img-top" src="/Ridemate.png" alt="RideMate" />
+          <div className="card-body">
+            <h3 className="name">RideMate</h3>
+            <p className="card-text">
+            A university car and bike pooling Application using MERN stack to reduce daily commute cost and reduce traffic and carbon footprints. </p>
+          </div>
+        </div>
+        </a>
       </div>
     </div>
   );
